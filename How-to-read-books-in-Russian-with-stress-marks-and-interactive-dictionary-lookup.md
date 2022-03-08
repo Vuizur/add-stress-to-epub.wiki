@@ -16,4 +16,4 @@ Then start the KOReader app and select any ebook. Now any long press on a word w
 
 You can now use this with ebooks by opening them in Calibre (simply double-clicking on the Epub file), marking words there, and pressing Ctrl + C + C
 
-**For Linux** KOReader should also work. I am sure you will figure it out. 
+**For Linux** KOReader should also work.
