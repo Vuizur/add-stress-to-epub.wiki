@@ -2,7 +2,7 @@
 <img src="https://user-images.githubusercontent.com/29223849/157286864-8683d76f-40b6-470e-91b5-0ecd00573e88.jpg"  height="500" />
 
 Here are the necessary steps (if you are stuck at any step, you can open an [issue](https://github.com/Vuizur/add-stress-to-epub/issues/new) and ask for help).:
-1. (Optional) First, follow the steps described [here](https://github.com/Vuizur/add-stress-to-epub) to add stress marks to the book.
+1. First, follow the steps described [here](https://github.com/Vuizur/add-stress-to-epub) to add stress marks to the book.
 
 2. Download the [Russian-English dictionary in Stardict format](https://github.com/Vuizur/ebook_dictionary_creator/releases/download/v1.0.0/Russian-English-Stardict.zip) und unpack the file to receive the russian_stardict folder
 
