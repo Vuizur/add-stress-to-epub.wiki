@@ -4,7 +4,7 @@
 Here are the necessary steps (if you are stuck at any step, you can open an [issue](https://github.com/Vuizur/add-stress-to-epub/issues/new) and ask for help).:
 1. First, follow the steps described [here](https://github.com/Vuizur/add-stress-to-epub) to add stress marks to the book.
 
-2. Download the [Russian-English dictionary in Stardict format](https://github.com/Vuizur/ebook_dictionary_creator/releases/download/v1.0.0/Russian-English-Stardict.zip) und unpack the file to receive the russian_stardict folder
+2. Download the [Russian-English dictionary in Stardict format](https://github.com/Vuizur/ebook_dictionary_creator/releases/download/v1.0.0/Russian-English.Stardict.zip) und unpack the file to receive the russian_stardict folder
 
 3. Then you need a program that can display ebooks and supports dictionaries.
 
