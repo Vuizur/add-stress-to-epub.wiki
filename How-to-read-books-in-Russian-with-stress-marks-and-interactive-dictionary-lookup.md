@@ -8,7 +8,7 @@ Here are the necessary steps (if you are stuck at any step, you can open an [iss
 
 3. Then you need a program that can display ebooks and supports dictionaries.
 
-**For Android Tablets**, I can recommend [KOReader](https://f-droid.org/en/packages/org.koreader.launcher.fdroid/). Install the app, then connect your tablet to the PC using a cable. Then unlock the screen of your tablet (and, depending on your tablet, also enable the file transfer option which might be in a notification). Then copy the russian_stardict folder into the /koreader/data/dict folder (and of course the ebooks you want to read into some other folder).
+**For Android Tablets/many e-book-readers**, I can recommend [KOReader](https://f-droid.org/en/packages/org.koreader.launcher.fdroid/). Install the app, then connect your tablet to the PC using a cable. Then unlock the screen of your tablet (and, depending on your tablet, also enable the file transfer option which might be in a notification). Then copy the russian_stardict folder into the /koreader/data/dict folder (and of course the ebooks you want to read into some other folder).
 
 Then start the KOReader app and select any ebook. Now any long press on a word will give you the translation!
 
